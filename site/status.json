@@ -1,5 +1,5 @@
 {
- "coleta": "2026-12-02T03:41-03:00",
+ "coleta": "2026-12-02T05:49-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
@@ -19,14 +19,13 @@
    "site": "https://cury.net",
    "construtora": "Cury",
    "total": 220,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-01"
+   "ok": true,
+   "atualizada": "2026-12-02"
   },
   {
    "site": "https://tenda.com",
    "construtora": "Tenda",
-   "total": 288,
+   "total": 287,
    "ok": true,
    "atualizada": "2026-12-02"
   },
@@ -90,9 +89,8 @@
    "site": "https://jbianchi.com.br",
    "construtora": "J.Bianchi",
    "total": 3,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-01"
+   "ok": true,
+   "atualizada": "2026-12-02"
   },
   {
    "site": "https://gfrempreendimentos.com.br",
