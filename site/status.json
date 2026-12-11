@@ -1,5 +1,5 @@
 {
- "coleta": "2026-12-11T02:25-03:00",
+ "coleta": "2026-12-11T05:55-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
@@ -19,9 +19,8 @@
    "site": "https://cury.net",
    "construtora": "Cury",
    "total": 220,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-10"
+   "ok": true,
+   "atualizada": "2026-12-11"
   },
   {
    "site": "https://tenda.com",
@@ -41,7 +40,8 @@
    "site": "https://sousaaraujo.com.br",
    "construtora": "Sousa Araujo",
    "total": 21,
-   "ok": true,
+   "ok": false,
+   "erro": "[Errno 101] Network is unreachable",
    "atualizada": "2026-12-11"
   },
   {
@@ -90,9 +90,8 @@
    "site": "https://jbianchi.com.br",
    "construtora": "J.Bianchi",
    "total": 3,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-10"
+   "ok": true,
+   "atualizada": "2026-12-11"
   },
   {
    "site": "https://gfrempreendimentos.com.br",
