@@ -1,25 +1,26 @@
 {
- "coleta": "2026-12-11T05:55-03:00",
+ "coleta": "2026-12-12T02:04-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
    "construtora": "Helbor",
    "total": 42,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.cacengenharia.com.br",
    "construtora": "C.A.C Engenharia",
    "total": 9,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://cury.net",
    "construtora": "Cury",
    "total": 220,
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
    "atualizada": "2026-12-11"
   },
   {
@@ -27,70 +28,70 @@
    "construtora": "Tenda",
    "total": 293,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://integraurbano.com.br",
    "construtora": "Integra Urbano",
    "total": 17,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://sousaaraujo.com.br",
    "construtora": "Sousa Araujo",
    "total": 21,
-   "ok": false,
-   "erro": "[Errno 101] Network is unreachable",
-   "atualizada": "2026-12-11"
+   "ok": true,
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.damebe.com.br",
    "construtora": "Damebe",
    "total": 4,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.eztec.com.br",
    "construtora": "EZTEC",
    "total": 52,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://econconstrutora.com.br",
    "construtora": "Econ",
-   "total": 111,
+   "total": 110,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.metrocasa.com.br",
    "construtora": "Metrocasa",
    "total": 100,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.vibraresidencial.com.br",
    "construtora": "Vibra Residencial",
    "total": 24,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://arboreengenharia.com.br",
    "construtora": "Árbore",
    "total": 47,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://jbianchi.com.br",
    "construtora": "J.Bianchi",
    "total": 3,
-   "ok": true,
+   "ok": false,
+   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
    "atualizada": "2026-12-11"
   },
   {
@@ -98,34 +99,35 @@
    "construtora": "GFR",
    "total": 8,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://scopel.com.br",
    "construtora": "Scopel",
-   "total": 8,
+   "total": 9,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://ribeira.com.br",
    "construtora": "Ribeira",
    "total": 6,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://construtoralumiar.com.br",
    "construtora": "Lumiar",
    "total": 14,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://jeronimodaveiga.com.br",
    "construtora": "Jeronimo da Veiga",
    "total": 5,
-   "ok": true,
+   "ok": false,
+   "erro": "timed out",
    "atualizada": "2026-12-11"
   },
   {
@@ -133,63 +135,63 @@
    "construtora": "Evo Life",
    "total": 9,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://lumy.com.br",
    "construtora": "Lumy",
    "total": 9,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://graalengenharia.com.br",
    "construtora": "Graal",
    "total": 13,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.longitude.com.br",
    "construtora": "Longitude",
    "total": 48,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.direcional.com.br",
    "construtora": "Direcional",
    "total": 114,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://eme.maishm.com.br",
    "construtora": "HM Engenharia",
    "total": 15,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://www.grupolidera.com.br",
    "construtora": "Lidera",
    "total": 19,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://ngnengenharia.com.br",
    "construtora": "NGN Engenharia",
    "total": 3,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   },
   {
    "site": "https://naplanta.app.br/cadastro",
    "construtora": "Cadastro pelo site",
    "total": 1,
    "ok": true,
-   "atualizada": "2026-12-11"
+   "atualizada": "2026-12-12"
   }
  ]
 }
