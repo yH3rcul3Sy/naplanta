@@ -1,5 +1,5 @@
 {
- "coleta": "2026-12-13T00:50-03:00",
+ "coleta": "2026-12-13T05:49-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
@@ -19,9 +19,8 @@
    "site": "https://cury.net",
    "construtora": "Cury",
    "total": 220,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-12"
+   "ok": true,
+   "atualizada": "2026-12-13"
   },
   {
    "site": "https://tenda.com",
@@ -90,17 +89,15 @@
    "site": "https://jbianchi.com.br",
    "construtora": "J.Bianchi",
    "total": 3,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-12"
+   "ok": true,
+   "atualizada": "2026-12-13"
   },
   {
    "site": "https://gfrempreendimentos.com.br",
    "construtora": "GFR",
    "total": 8,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-12"
+   "ok": true,
+   "atualizada": "2026-12-13"
   },
   {
    "site": "https://scopel.com.br",
@@ -127,9 +124,8 @@
    "site": "https://jeronimodaveiga.com.br",
    "construtora": "Jeronimo da Veiga",
    "total": 5,
-   "ok": false,
-   "erro": "Server error '503 Service Unavailable' for url 'https://conceitosupercalifornia.com.br/robots.txt'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
-   "atualizada": "2026-12-11"
+   "ok": true,
+   "atualizada": "2026-12-13"
   },
   {
    "site": "https://evolifeincorporadora.com.br",
