@@ -1,5 +1,5 @@
 {
- "coleta": "2026-12-14T05:49-03:00",
+ "coleta": "2026-12-14T11:29-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
@@ -81,7 +81,7 @@
   {
    "site": "https://arboreengenharia.com.br",
    "construtora": "Árbore",
-   "total": 47,
+   "total": 45,
    "ok": true,
    "atualizada": "2026-12-14"
   },
