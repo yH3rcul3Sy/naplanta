@@ -1,5 +1,5 @@
 {
- "coleta": "2026-12-14T02:53-03:00",
+ "coleta": "2026-12-14T05:49-03:00",
  "fontes": [
   {
    "site": "https://helbor.com.br",
@@ -19,9 +19,8 @@
    "site": "https://cury.net",
    "construtora": "Cury",
    "total": 220,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-13"
+   "ok": true,
+   "atualizada": "2026-12-14"
   },
   {
    "site": "https://tenda.com",
@@ -90,9 +89,8 @@
    "site": "https://jbianchi.com.br",
    "construtora": "J.Bianchi",
    "total": 3,
-   "ok": false,
-   "erro": "nenhum empreendimento retornado (site fora do ar ou bloqueando o acesso)",
-   "atualizada": "2026-12-13"
+   "ok": true,
+   "atualizada": "2026-12-14"
   },
   {
    "site": "https://gfrempreendimentos.com.br",
@@ -126,7 +124,8 @@
    "site": "https://jeronimodaveiga.com.br",
    "construtora": "Jeronimo da Veiga",
    "total": 5,
-   "ok": true,
+   "ok": false,
+   "erro": "timed out",
    "atualizada": "2026-12-14"
   },
   {
@@ -140,9 +139,8 @@
    "site": "https://lumy.com.br",
    "construtora": "Lumy",
    "total": 9,
-   "ok": false,
-   "erro": "timed out",
-   "atualizada": "2026-12-13"
+   "ok": true,
+   "atualizada": "2026-12-14"
   },
   {
    "site": "https://graalengenharia.com.br",
@@ -183,9 +181,8 @@
    "site": "https://ngnengenharia.com.br",
    "construtora": "NGN Engenharia",
    "total": 3,
-   "ok": false,
-   "erro": "timed out",
-   "atualizada": "2026-12-13"
+   "ok": true,
+   "atualizada": "2026-12-14"
   },
   {
    "site": "https://naplanta.app.br/cadastro",
