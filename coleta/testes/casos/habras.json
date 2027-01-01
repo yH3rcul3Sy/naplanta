@@ -1,0 +1,43 @@
+{
+ "url": "https://www.habrasconstrutora.com.br/urban-residencial/",
+ "card": [
+  "https://www.habrasconstrutora.com.br/urban-residencial/",
+  "Lançamento",
+  "Mogi das Cruzes",
+  "SP",
+  "Urban Residencial",
+  [
+   2,
+   2
+  ],
+  [
+   49.0,
+   50.0
+  ],
+  "https://www.habrasconstrutora.com.br/wp-content/uploads/elementor/thumbs/MOGI_FACHADA_R02_ALTA-1-rdu5g5gdlio9zu7zyk8w0d9rrcsiovcyowuj6h89j8.webp"
+ ],
+ "esperado": [
+  {
+   "nome": "Urban Residencial",
+   "construtora": "Habras",
+   "etapa": "Lançamento",
+   "endereco": "Rua Julio Aragão, 272, Brás Cubas, Mogi das Cruzes - SP",
+   "cidade": "Mogi das Cruzes",
+   "uf": "SP",
+   "lat": null,
+   "lng": null,
+   "dorms": [
+    2,
+    2
+   ],
+   "m2": [
+    49.0,
+    50.0
+   ],
+   "texto": "Urban Residencial apartamentos",
+   "imagem": "https://www.habrasconstrutora.com.br/wp-content/uploads/elementor/thumbs/MOGI_FACHADA_R02_ALTA-1-rdu5g5gdlio9zu7zyk8w0d9rrcsiovcyowuj6h89j8.webp",
+   "fonte": "https://www.habrasconstrutora.com.br/urban-residencial/",
+   "mcmv": false
+  }
+ ]
+}
