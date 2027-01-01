@@ -244,8 +244,8 @@ def completar(e):
         e['lat'], e['lng'], aprox = achado
         if aprox:
             e['aprox'] = aprox
-    if e['lat'] is not None and not e['cidade']:
+    if e['lat'] is not None and not (e['cidade'] and e['uf']):  # a Arbore traz a cidade sem a UF em algumas paginas
         a = _get('reverse', lat=e['lat'], lon=e['lng'], zoom=10).get('address', {})
-        e['cidade'], e['uf'] = _cidade(a), a.get('ISO3166-2-lvl4', '').removeprefix('BR-') or None
+        e['cidade'], e['uf'] = e['cidade'] or _cidade(a), e['uf'] or a.get('ISO3166-2-lvl4', '').removeprefix('BR-') or None
     e['bairro'] = e.get('bairro') or _bairro(e)  # por ultimo, com a cidade ja conhecida; publicado: filtro por bairro no site
     return e

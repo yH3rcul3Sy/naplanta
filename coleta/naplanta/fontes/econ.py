@@ -34,7 +34,7 @@ def parse(url, html):
         'lat': loc.get('latitude'), 'lng': loc.get('longitude'),
         'dorms': [min(quartos), max(quartos)] if quartos else None,
         'm2': [min(metros), max(metros)] if metros else None,
-        'entrega': str(e['ano_obra']) if e.get('ano_obra') else None,
+        # sem 'entrega': ano_obra e o inicio da obra, nao a entrega (Buono Bom Retiro: lancado em 2025, ano_obra 2025)
         'texto': f"{e['titulo']} apartamentos",
         'imagem': (e.get('new_thumb') or (e.get('fotos') or [{}])[0].get('path')),
         'fonte': url,
